@@ -1,0 +1,77 @@
+# =========================
+# Unity Generated Folders
+# =========================
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# =========================
+# Memory Captures
+# =========================
+
+MemoryCaptures/
+
+# =========================
+# Asset meta data
+# =========================
+
+# Keep meta files!
+!*.meta
+
+# =========================
+# IDE Files
+# =========================
+
+# Visual Studio
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# =========================
+# OS Files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# Crash Reports
+# =========================
+
+sysinfo.txt
+
+# =========================
+# Addressables (if used)
+# =========================
+
+# (optional — only if you use build output)
+ServerData/
+
+# =========================
+# DOTween (Optional)
+# =========================
+
+# If you regenerate DOTween modules per project
+# You usually DON'T ignore it, but some people prefer:
+# Assets/Demigiant/DOTween/Modules/
+
